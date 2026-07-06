@@ -1,0 +1,25 @@
+[project]
+name = "turbine-generation"
+version = "0.1.0"
+description = "Estimate turbine power generation based on neighbours."
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [{ name = "David Huang", email = "dh.fwc18@gmail.com" }]
+dependencies = [
+    "ipykernel>=7.3.0",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.1",
+    "polars>=1.0",
+    "scikit-learn>=1.9.0",
+    "statsmodels>=0.14.6",
+    "xgboost>=3.3.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black[ipykernel]>=26.5.1",
+]
